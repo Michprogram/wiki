@@ -2,7 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { 
   Terminal, Shield, Zap, Skull, 
   Lock, BookOpen, Search, ChevronRight, 
-  Cpu, Bug, X, Eye, Server, AlertTriangle, code
+  Cpu, Bug, X, Eye, Server, AlertTriangle, Code
 } from 'lucide-react';
 
 export default function App() {
@@ -26,8 +26,9 @@ export default function App() {
       {label}
     </button>
   );
-// ==========================================
-  // COMPONENTE DE EJEMPLO GRAFICO (TERMINAL)
+
+  // ==========================================
+  // 2. COMPONENTE DE EJEMPLO GRAFICO
   // ==========================================
   const ExampleBlock = ({ title, code, payload, output }) => (
     <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden my-8 shadow-2xl">
@@ -70,7 +71,7 @@ export default function App() {
   );
 
   // ==========================================
-  // 2. BASE DE DATOS EXTENSA DE LA WIKI
+  // 3. BASE DE DATOS EXTENSA DE LA WIKI
   // ==========================================
   const wikiData = {
     fundamentos: {
@@ -102,7 +103,7 @@ export default function App() {
         </div>
       )
     },
-   anatomia: {
+    anatomia: {
       title: "Anatomía Insegura (Ejemplos)",
       icon: Code,
       tags: ["código", "ejemplos-visuales", "php", "nodejs", "shell_exec"],
@@ -145,7 +146,7 @@ daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
           />
         </div>
       )
-    }, 
+    },
     vectores: {
       title: "Vectores de Ataque & Red Team",
       icon: Search,
@@ -313,7 +314,7 @@ fs.readFile(userInput, 'utf8', (err, data) => { ... });`}</code>
   };
 
   // ==========================================
-  // 3. MOTOR DE BÚSQUEDA INTERNO DE LA WIKI
+  // 4. MOTOR DE BÚSQUEDA INTERNO DE LA WIKI
   // ==========================================
   const searchResults = useMemo(() => {
     if (!searchQuery.trim()) return [];
